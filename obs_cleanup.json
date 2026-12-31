@@ -1,0 +1,10 @@
+{
+  "folders": [
+    "~/Movies/OBS",
+    "/Volumes/Media/Streams"
+  ],
+  "days": 30,
+  "extensions": ["mkv", "mp4", "mov", "flv", "ts"],
+  "recursive": false,
+  "remove_empty_dirs": false
+}
